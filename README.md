@@ -200,10 +200,10 @@ If you find nanochat helpful in your research cite simply as:
 ```bibtex
 @misc{nanochat,
   author = {Kishan M Raju},
-  title = {nanochat: The best ChatGPT that \$100 can buy},
+  title = {nanochat},
   year = {2026},
   publisher = {GitHub},
-  url = {https://github.com/kishanmrajurpathy/nanochat}
+  url = {https://github.com/kishanmraju/nanochat}
 }
 ```
 
