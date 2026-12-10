@@ -17,10 +17,8 @@ Presently, the main focus of development is on tuning the pretraining stage, whi
 | 2 | 2.91 | 0.74504 | 0.2578 | d26 slightly undertrained **+fp8** | Feb 2 2026 | a67eba3 | @kishanmraju |
 | 3 | 2.76 | 0.74645 | 0.2602 | bump total batch size to 1M tokens | Feb 5 2026 | 2c062aa | @kishanmraju |
 | 4 | 2.02 | 0.71854 | 0.2571 | change dataset to NVIDIA ClimbMix | Mar 4 2026 | 324e69c | @kishanmraju |
-| 5 | 1.80 | 0.71808 | 0.2690 | autoresearch round 1| Mar 9 2026 | 
-6ed7d1d | @kishanmraju |
-| 6 | 1.65 | 0.71800 | 0.2626 | autoresearch round 2 | Mar 14 2026 | 
-a825e63 | @kishanmraju |
+| 5 | 1.80 | 0.71808 | 0.2690 | autoresearch round 1| Mar 9 2026 | 6ed7d1d | @kishanmraju |
+| 6 | 1.65 | 0.71800 | 0.2626 | autoresearch round 2 | Mar 14 2026 | a825e63 | @kishanmraju |
 
 The primary metric we care about is "time to GPT-2" - the wall clock time needed to outperform the GPT-2 (1.6B) CORE metric on an 8XH100 GPU node. The GPT-2 CORE score is 0.256525.
 
